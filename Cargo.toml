@@ -3,7 +3,16 @@ name = "rs-xml2selected"
 version = "0.1.0"
 edition = "2024"
 
+description = "Prints the selected part of the xml using xpath."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-xml2selected"
+homepage = "https://github.com/takanoriyanagitani/rs-xml2selected"
+documentation = "https://docs.rs/rs-xml2selected/latest"
+keywords = ["xml", "xpath", "wasi"]
+
 exclude = [
+    "rs-xml2selected.wasm",
+    "opt.wasm",
 ]
 
 [lints.rust]
